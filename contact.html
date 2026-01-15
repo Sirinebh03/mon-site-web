@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me Contacter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Me Contacter</h1>
+        <p class="subtitle">N'hésitez pas à me laisser un message</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours académique</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="experiences.html">Expériences</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières & Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="contact-container">
+            <article class="contact-info">
+                <h2>Informations de Contact</h2>
+                <p><strong>Email :</strong> <a href="mailto:sirinebh03@gmail.com">sirinebh03@gmail.com</a></p>
+                <p><strong>Téléphone :</strong> +216 96728454</p>
+                <p><strong>Adresse :</strong> Sfax, Tunisie</p>
+                <p><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/sirine-benhassouna-a89baa2aa/" target="_blank">Mon profil LinkedIn</a></p>
+                <p><strong>GitHub :</strong> <a href="https://github.com/Sirinebh03" target="_blank">Mon profil GitHub</a></p>
+            </article>
+
+            <article class="contact-form">
+                <h2>Formulaire de Contact</h2>
+                <form action="mailto:sirinebh03@gmail.com" method="get">
+                    <fieldset>
+                        <legend>Vos coordonnées</legend>
+                        
+                        <label for="nom">Nom * :</label>
+                        <input type="text" name="nom" id="nom" required placeholder="Votre nom">
+
+                        <label for="prenom">Prénom * :</label>
+                        <input type="text" name="prenom" id="prenom" required placeholder="Votre prénom">
+
+                        <label for="email">Email * :</label>
+                        <input type="email" name="email" id="email" required placeholder="votre.email@example.com">
+
+                        <label for="tel">Téléphone :</label>
+                        <input type="tel" name="tel" id="tel" placeholder="+216 XX XXX XXX">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Votre message</legend>
+                        
+                        <label for="sujet">Sujet * :</label>
+                        <input type="text" name="sujet" id="sujet" required placeholder="Sujet de votre message">
+
+                        <label for="message">Message * :</label>
+                        <textarea name="message" id="message" rows="8" cols="50" required placeholder="Votre message ici..."></textarea>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Préférences</legend>
+                        
+                        <p>Moyen de contact préféré :</p>
+                        <input type="radio" name="contact_pref" value="email" id="pref_email" checked>
+                        <label for="pref_email">Email</label><br>
+                        
+                        <input type="radio" name="contact_pref" value="telephone" id="pref_tel">
+                        <label for="pref_tel">Téléphone</label><br>
+
+                        <input type="checkbox" name="copie" id="copie" value="oui">
+                        <label for="copie">Recevoir une copie du message</label>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <input type="submit" value="Envoyer">
+                        <input type="reset" value="Réinitialiser">
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Sirine Ben Hassouna. Tous droits réservés.</p>
+        <p>Projet réalisé dans le cadre du module Programmation Web 1 - IIT</p>
+    </footer>
+</body>
+</html>

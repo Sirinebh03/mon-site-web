@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Programmation Web</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/quiz.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Quiz Programmation Web</h1>
+        <p class="subtitle">Testez vos connaissances en HTML, CSS et JavaScript</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours académique</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="experiences.html">Expériences</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="matieres.html">Matières & Projets</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="quiz-container">
+            <form name="quizForm" id="quizForm">
+                
+                <fieldset>
+                    <legend>Question 1 : Que signifie HTML ?</legend>
+                    <input type="radio" name="q1" value="a" id="q1a">
+                    <label for="q1a">Hyper Text Markup Language</label><br>
+                    <input type="radio" name="q1" value="b" id="q1b">
+                    <label for="q1b">High Tech Modern Language</label><br>
+                    <input type="radio" name="q1" value="c" id="q1c">
+                    <label for="q1c">Home Tool Markup Language</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 2 : Quelle balise permet de créer un paragraphe en HTML ?</legend>
+                    <input type="radio" name="q2" value="a" id="q2a">
+                    <label for="q2a">&lt;paragraph&gt;</label><br>
+                    <input type="radio" name="q2" value="b" id="q2b">
+                    <label for="q2b">&lt;p&gt;</label><br>
+                    <input type="radio" name="q2" value="c" id="q2c">
+                    <label for="q2c">&lt;para&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 3 : CSS signifie :</legend>
+                    <input type="radio" name="q3" value="a" id="q3a">
+                    <label for="q3a">Cascading Style Sheets</label><br>
+                    <input type="radio" name="q3" value="b" id="q3b">
+                    <label for="q3b">Computer Style Sheets</label><br>
+                    <input type="radio" name="q3" value="c" id="q3c">
+                    <label for="q3c">Creative Style System</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 4 : Comment déclare-t-on une variable en JavaScript ?</legend>
+                    <input type="radio" name="q4" value="a" id="q4a">
+                    <label for="q4a">var nomVariable;</label><br>
+                    <input type="radio" name="q4" value="b" id="q4b">
+                    <label for="q4b">variable nomVariable;</label><br>
+                    <input type="radio" name="q4" value="c" id="q4c">
+                    <label for="q4c">v nomVariable;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 5 : Quelle propriété CSS change la couleur du texte ?</legend>
+                    <input type="radio" name="q5" value="a" id="q5a">
+                    <label for="q5a">text-color</label><br>
+                    <input type="radio" name="q5" value="b" id="q5b">
+                    <label for="q5b">color</label><br>
+                    <input type="radio" name="q5" value="c" id="q5c">
+                    <label for="q5c">font-color</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 6 : Quelle balise HTML5 définit une section de navigation ?</legend>
+                    <input type="radio" name="q6" value="a" id="q6a">
+                    <label for="q6a">&lt;nav&gt;</label><br>
+                    <input type="radio" name="q6" value="b" id="q6b">
+                    <label for="q6b">&lt;navigation&gt;</label><br>
+                    <input type="radio" name="q6" value="c" id="q6c">
+                    <label for="q6c">&lt;menu&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 7 : Comment affiche-t-on un message d'alerte en JavaScript ?</legend>
+                    <input type="radio" name="q7" value="a" id="q7a">
+                    <label for="q7a">alert("message");</label><br>
+                    <input type="radio" name="q7" value="b" id="q7b">
+                    <label for="q7b">msg("message");</label><br>
+                    <input type="radio" name="q7" value="c" id="q7c">
+                    <label for="q7c">message("alert");</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 8 : Quelle propriété CSS permet de créer des coins arrondis ?</legend>
+                    <input type="radio" name="q8" value="a" id="q8a">
+                    <label for="q8a">corner-radius</label><br>
+                    <input type="radio" name="q8" value="b" id="q8b">
+                    <label for="q8b">border-radius</label><br>
+                    <input type="radio" name="q8" value="c" id="q8c">
+                    <label for="q8c">round-corner</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 9 : Quel attribut HTML lie un label à un input ?</legend>
+                    <input type="radio" name="q9" value="a" id="q9a">
+                    <label for="q9a">for</label><br>
+                    <input type="radio" name="q9" value="b" id="q9b">
+                    <label for="q9b">link</label><br>
+                    <input type="radio" name="q9" value="c" id="q9c">
+                    <label for="q9c">target</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 10 : Comment sélectionne-t-on un élément par son ID en JavaScript ?</legend>
+                    <input type="radio" name="q10" value="a" id="q10a">
+                    <label for="q10a">document.getElementById("id")</label><br>
+                    <input type="radio" name="q10" value="b" id="q10b">
+                    <label for="q10b">document.getElement("id")</label><br>
+                    <input type="radio" name="q10" value="c" id="q10c">
+                    <label for="q10c">document.selectId("id")</label>
+                </fieldset>
+
+                <div class="quiz-buttons">
+                    <input type="button" value="Valider" onclick="corrigerQuiz()">
+                    <input type="reset" value="Réinitialiser">
+                </div>
+            </form>
+
+            <div id="resultat"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Sirine Ben Hassouna. Tous droits réservés.</p>
+        <p>Projet réalisé dans le cadre du module Programmation Web 1 - IIT</p>
+    </footer>
+</body>
+</html>
